@@ -1,0 +1,289 @@
+/*CSS GENERADO POR IA*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: #ececec;
+    color: #222;
+}
+
+.volver-index {
+    text-decoration: none;
+    font-size: 2rem;
+    color: #ececec;
+
+}
+
+/* Contenedor principal bajo la barra de navegación */
+.container {
+    max-width: 900px;
+    margin: 3rem auto;
+    /* Centra el contenido */
+    padding: 0 1rem;
+    /* Un poco de aire lateral */
+}
+
+/* -------- NAVBAR -------- */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242424;
+    padding: 1rem 2rem;
+    color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar-link {
+    text-decoration: none;
+    color: #ddd;
+    font-size: 1rem;
+    padding-bottom: 2px;
+    transition: color 0.2s ease, border-bottom 0.2s ease;
+}
+
+.navbar-link:hover {
+    color: white;
+}
+
+.navbar-link-active {
+    color: #61dafb;
+    border-bottom: 2px solid #61dafb;
+}
+
+/* -------- PÁGINA DE INICIO -------- */
+
+.pagina-inicio {
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pagina-inicio h1 {
+    text-align: center;
+    margin-bottom: 1.2rem;
+}
+
+.pagina-inicio p {
+    text-align: center;
+    color: #444;
+}
+
+.pagina-inicio ul {
+    margin-top: 1.5rem;
+    line-height: 1.8;
+    list-style: disc;
+    padding-left: 1.5rem;
+}
+
+.pagina-inicio li {
+    font-size: 1.05rem;
+}
+
+/* ======================================================
+   ESTADO CON ARRAY – ESTILOS ESPECÍFICOS DEL COMPONENTE
+   ====================================================== */
+
+/* Contenedor general del componente */
+.lista-numeros {
+    margin-top: 2rem;
+}
+
+/* ---------------- BOTONES ---------------- */
+
+.botones {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.boton {
+    background-color: #242424;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    font-size: 1rem;
+}
+
+.boton:hover {
+    background-color: #3a3a3a;
+}
+
+.boton:active {
+    transform: scale(0.97);
+}
+
+/* ---------------- LISTA DE NÚMEROS ---------------- */
+
+.p-lista-numeros {
+    margin-top: 1rem;
+}
+
+.lista-numeros ul,
+.lista-numeros {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* Cada número dentro del <li> */
+.lista-numeros li {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.1rem;
+    width: fit-content;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.lista-numeros li:hover {
+    background-color: #f0f0f0;
+    transform: translateX(4px);
+}
+
+/* Mensaje cuando no hay números */
+.lista-vacia {
+    color: #555;
+    font-style: italic;
+    box-shadow: none;
+    background: none;
+    padding: 0;
+    cursor: default;
+    transform: none;
+}
+
+/* ==========================================
+   JUGANDO AL EUROMILLÓN – ESTILOS COMPONENTE
+   ========================================== */
+
+.apuestas-container {
+    margin-top: 2rem;
+    background: #f8f8f8;
+    border-radius: 12px;
+    padding: 2rem 2.5rem;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Título con combinación premiada */
+.apuestas-container h2 {
+    font-size: 1.25rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* Botón principal para generar apuesta */
+.boton-generar {
+    display: inline-block;
+    margin: 0 auto 1.5rem auto;
+    background-color: #242424;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    font-size: 1rem;
+}
+
+.boton-generar:hover {
+    background-color: #3a3a3a;
+}
+
+.boton-generar:active {
+    transform: scale(0.97);
+}
+
+/* Bloque donde se muestra la apuesta generada */
+.mostrar-apuesta {
+    margin-top: 1rem;
+    padding: 1rem 1.2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.apuesta-generada {
+    margin: 0;
+    font-size: 1.05rem;
+}
+
+/* Bloque de resultado (aciertos, premiado, etc.) */
+.apuesta-resultado {
+    margin-top: 1.5rem;
+    padding: 1rem 1.2rem;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+.apuesta-resultado p {
+    margin-bottom: 0.4rem;
+}
+
+/* Si luego quisieras marcar visualmente apuestas premiadas,
+   podrías usar algo como esta clase auxiliar: */
+.apuesta-premiada {
+    border-left: 4px solid #28a745;
+}
+
+.apuesta-no-premiada {
+    border-left: 4px solid #dc3545;
+}
+
+/* Responsive ligero */
+@media (max-width: 700px) {
+    .apuestas-container {
+        padding: 1.5rem 1.5rem;
+    }
+
+    .apuestas-container h2 {
+        font-size: 1.1rem;
+    }
+}
+
+
+
+/* -------- RESPONSIVE -------- */
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .navbar-links {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .container {
+        margin-top: 2rem;
+    }
+
+    .pagina-inicio {
+        padding: 1.5rem 1.5rem;
+    }
+}
